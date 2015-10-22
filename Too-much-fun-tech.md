@@ -24,32 +24,53 @@ Once upon a time there was a project called DSE, which changed into Solandra and
 And a project named Cassandra.  Based on Google BigTable
 Now both are part of DataStax Enterprise (And you have to pay for them?) but maybe there's still a way to get them to work together for free?
 
-More information:
+## More information:
+
 http://cassandra.apache.org/
+
 http://www.planetcassandra.org/what-is-apache-cassandra/
+
 http://dolinked.com/questions/665571/apache-cassandra-integration-with-apache-solr
+
 http://bigdatatutor.blogspot.com/2014/08/solr-cassandra-integaration-without.html
+
 http://stackoverflow.com/questions/12324837/apache-cassandra-integration-with-apache-solr
+
 http://grokbase.com/t/cassandra/user/1517npbfyh/are-triggers-in-cassandra-2-1-2-performace-hog/oldest
+
 http://wiki.pentaho.com/display/BAD/How+To+Create+a+Report+with+Cassandra
+
 http://cassandra-user-incubator-apache-org.3065146.n2.nabble.com/Are-Triggers-in-Cassandra-2-1-2-performace-Hog-td7598581.html
+
 http://thenewstack.io/rackspace-microsoft-and-the-game-to-make-cassandra-accessible-to-the-mainstream/
+
 https://code.google.com/a/apache-extras.org/p/cassandra-jdbc/
+
 http://www.scriptscoop.com/t/e9bc05331064/when-to-use-cassandra-vs-solr-in-dse.html
-https://docs.google.com/a/deliv.co/file/d/0B970zKSiYZp5M2NleGdyRVJXckk/edit?mkt_tok=3RkMMJWWfF9wsRow5/mYJoDpwmWGd5mht7VzDtPj1OY6hBorI7mJK1TtuMFUGpsqOO2fFQMDB5F5
+
+https://docs.google.com/a/deliv.co/file/d/0B970zKSiYZp5M2NleGdyRVJXckk/edit?
+
+mkt_tok=3RkMMJWWfF9wsRow5/mYJoDpwmWGd5mht7VzDtPj1OY6hBorI7mJK1TtuMFUGpsqOO2fFQMDB5F5
 
 Or maybe
 # Elastic Search Hive can do data and searching:
+
 http://www.scriptscoop.com/t/11754957d289/elasticsearch-elastic-search-hive-integration-issues.html
+
 http://stackoverflow.com/questions/33185905/elasticsearch-with-cassandra-integration
 
 # Hadoop and Cassandra
+
 Cool tools but integration is hard?
+
 http://www.scriptscoop.com/t/b1e20b88ef2c/hadoop-and-cassandra-integration-how-to.html
 
 # DataStax does NoSQL
+
 http://www.datastax.com/relational-database-to-nosql
+
 http://www.datastax.com/products/datastax-enterprise-search
+
 http://docs.datastax.com/en/datastax_enterprise2.1/search/index
 
 # Spark
