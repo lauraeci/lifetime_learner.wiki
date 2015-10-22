@@ -74,6 +74,8 @@ http://www.datastax.com/products/datastax-enterprise-search
 http://docs.datastax.com/en/datastax_enterprise2.1/search/index
 
 # Spark
+Kafka and Spark
+http://www.michael-noll.com/blog/2014/10/01/kafka-spark-streaming-integration-example-tutorial/
 
 # Looker
 
@@ -81,4 +83,3 @@ http://docs.datastax.com/en/datastax_enterprise2.1/search/index
 
 # JHipster
 http://jhipster.github.io/
-
