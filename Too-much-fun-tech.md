@@ -48,9 +48,7 @@ https://code.google.com/a/apache-extras.org/p/cassandra-jdbc/
 
 http://www.scriptscoop.com/t/e9bc05331064/when-to-use-cassandra-vs-solr-in-dse.html
 
-https://docs.google.com/a/deliv.co/file/d/0B970zKSiYZp5M2NleGdyRVJXckk/edit?
-
-mkt_tok=3RkMMJWWfF9wsRow5/mYJoDpwmWGd5mht7VzDtPj1OY6hBorI7mJK1TtuMFUGpsqOO2fFQMDB5F5
+https://docs.google.com/a/deliv.co/file/d/0B970zKSiYZp5M2NleGdyRVJXckk/edit?mkt_tok=3RkMMJWWfF9wsRow5/mYJoDpwmWGd5mht7VzDtPj1OY6hBorI7mJK1TtuMFUGpsqOO2fFQMDB5F5
 
 Or maybe
 # Elastic Search Hive can do data and searching:
