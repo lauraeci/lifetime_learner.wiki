@@ -2,7 +2,7 @@ Welcome to the lifetime_learner wiki!
 
 Here are the things I'm interested in and would like to research more:
 
-Socket based messaging:
+# Socket based messaging:
 
 http://redis.io/topics/pubsub/
 
