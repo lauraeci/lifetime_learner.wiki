@@ -1,6 +1,6 @@
 # Welcome to the lifetime_learner wiki!
 
-**Problem:** As an Engineer, I want to use the latest technology (yet not unproven Edge technology), only replacing an older technology if it works better than current solutions. A lot of documentation is outdated and search engine results return older information.  Integration and creating a proof of concept takes a lot of effort.  Projects you might want to use are abandoned, deprecated, undocumented, merged into larger commercial products, etc.
+**Problem:** As an Engineer, I want to use the latest technology (yet not unproven Edge technology), only replacing an older technology if it works better than current solutions. A lot of documentation is outdated and search engine results return older information.  Integration and creating a proof of concept takes a lot of effort.  Ideas are rejected in favor of quicker short term solutions or a proposal might not be able to prove its efficiency in terms of speed and cost.  Projects you might want to use are abandoned, deprecated, undocumented, merged into larger commercial products, etc.
 
 But still I continue my unending search for knowledge and the right tools to get things done (having fun along the way)
 
