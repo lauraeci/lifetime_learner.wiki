@@ -10,10 +10,6 @@ It uses __metaclass__ to redefine
 Motivations for creating abc:
 https://www.python.org/dev/peps/pep-3119/
 
-Python.org
-Welcome to Python.org
-The official home of the Python Programming Language
-
 A new module abc which serves as an "ABC support framework". It defines a metaclass for use with ABCs and a decorator that can be used to define abstract methods.
 
 Example:
