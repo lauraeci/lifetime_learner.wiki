@@ -1,4 +1,4 @@
-Python is a little different than Ruby, here's what you forgot about Python:
+**Python is a little different than Ruby, here's what you forgot about Python:**
 
 What is static?
 static means there is one copy (maybe private to some module) system-wide.
