@@ -67,3 +67,13 @@ When the class definition is read, if `__metaclass__` is defined then the callab
 
 Modifying the class dictionary prior to the class being created.
 Returning an instance of another class – essentially performing the role of a factory function.
+
+**Profiling Python**
+
+pyprof2calltree-1.3.2
+
+http://stackoverflow.com/questions/1896032/using-cprofile-results-with-kcachegrind
+
+python -m cProfile -o profile_data.pyprof run_cli.py
+
+pyprof2calltree -i profile_data.pyprof && qcachegrind profile_data.pyprof.log
