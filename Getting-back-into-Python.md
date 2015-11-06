@@ -26,7 +26,7 @@ https://docs.python.org/2/library/abc.html
 Abc is created by Guido (Google) and Talin
 Author:    Guido van Rossum <guido at python.org>, Talin <talin at acm.org>
 
-It uses '''__metaclass__''' to redefine 
+It uses `__metaclass__` to redefine 
 
 Motivations for creating abc:
 https://www.python.org/dev/peps/pep-3119/
@@ -63,7 +63,7 @@ https://docs.python.org/2.7/reference/datamodel.html
 3.4.3. Customizing class creation
 By default, new-style classes are constructed using type(). A class definition is read into a separate namespace and the value of class name is bound to the result of type(name, bases, dict).
 
-When the class definition is read, if __metaclass__ is defined then the callable assigned to it will be called instead of type(). This allows classes or functions to be written which monitor or alter the class creation process:
+When the class definition is read, if `__metaclass__` is defined then the callable assigned to it will be called instead of type(). This allows classes or functions to be written which monitor or alter the class creation process:
 
 Modifying the class dictionary prior to the class being created.
 Returning an instance of another class – essentially performing the role of a factory function.
