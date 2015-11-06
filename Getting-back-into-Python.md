@@ -12,14 +12,14 @@ How do you declare a static method?
 **Underscore variables: **
 Prefixing the function names with a single underscore is a convention to say that they are private, and it will also prevent them from being imported with a from module import *.
 
-Another technique is to specify an '''__all__''' list in the module - this can just be done in the module itself (you don't need an __init__.py file)
+Another technique is to specify an `__all__` list in the module - this can just be done in the module itself (you don't need an `__init__.py` file)
 
-'''__all__''' = ['my_class_name']
+`__all__` = ['my_class_name']
 This is more of a whitelist approach, so you can have full control over what gets imported without using leading underscores.
 
 So unless your methods logically belong in the class, and from your description they don't, I would leave them as module level functions and use one of these two approaches to make them private.
 
-**How do Python classes get created, what is abc and '''__metaclass__'''**
+**How do Python classes get created, what is abc and `__metaclass__`**
 
 https://docs.python.org/2/library/abc.html
 
@@ -56,7 +56,7 @@ Example:
     `def _regression_function(self, straight_line_distance):`
         `"""Return a float estimating a distance given a haversine distance."""`
 
-New-style classes inherit their metaclass from their base class (e.g. object), unless __metaclass__ is provided as a class variable.
+New-style classes inherit their metaclass from their base class (e.g. object), unless `__metaclass__` is provided as a class variable.
 
 https://docs.python.org/2.7/reference/datamodel.html
 
