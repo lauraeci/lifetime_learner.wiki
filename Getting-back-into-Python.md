@@ -1,7 +1,7 @@
 **Python is a little different than Ruby, here's what you forgot about Python:**
 
 What is static?
-static means there is one copy (maybe private to some module) system-wide.
+static means there is one copy (maybe private to some module) or system-wide.
 
 "Variables declared inside the class definition, but not inside a method are class or static variables” key detail of python
 
