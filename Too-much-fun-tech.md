@@ -83,3 +83,20 @@ http://www.michael-noll.com/blog/2014/10/01/kafka-spark-streaming-integration-ex
 
 # JHipster
 http://jhipster.github.io/
+
+More fun..
+* - https://www.mongodb.org
+
+* - http://docs.treasuredata.com/articles/td-agent
+
+* - https://www.nagios.org
+
+* - http://www.thruk.org
+
+* - http://graphite.wikidot.com
+
+* - https://github.com/shawn-sterling/graphios
+
+* - http://grafana.org
+
+* - https://github.com/mariano-fiorentino/amidGUI
