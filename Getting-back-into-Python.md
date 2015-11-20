@@ -1,5 +1,10 @@
 **Python is a little different than Ruby, here's what you forgot about Python:**
 
+Python string formatting
+https://docs.python.org/2/library/string.html#format-specification-mini-language
+
+Division
+https://www.python.org/dev/peps/pep-0238/
 **What is static?**
 static means there is one copy (maybe private to some module) or system-wide.
 
