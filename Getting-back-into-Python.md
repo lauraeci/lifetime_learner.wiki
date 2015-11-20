@@ -3,7 +3,7 @@
 Python string formatting
 https://docs.python.org/2/library/string.html#format-specification-mini-language
 
-Division
+## Division
 https://www.python.org/dev/peps/pep-0238/
 
 **What is static?**
