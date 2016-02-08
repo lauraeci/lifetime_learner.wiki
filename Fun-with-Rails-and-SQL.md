@@ -10,3 +10,45 @@ Hey cool... comment is an object, I can ask it its length, but no...
 
 length is not defined on Active Record, but it still works so it loads all the records then calls the length on the collection.
 
+Welcome to Rails, what are these new methods?
+
+## Update Attributes vs save
+update_attributes vs save, update_attributes only updates the attributes in attribute_accessible, does not allow for mass assignment
+If there are attributes that are missing you need to do save for those attributes separately
+
+## Blank?
+An object is blank if it's false, empty, or a whitespace string. For example, false, '', ' ', nil, [], and {} are all blank.
+
+## Flat map
+http://apidock.com/ruby/Enumerable/flat_map
+returns an array
+a.flat_map(&b) works exactly like a.map(&b).flatten!(1).
+
+## How about association extensions?
+Take advantage of active record associations 
+class Item < ActiveRecord::Base
+  has_many :orders do
+    def for_user(user_id)
+      where(user_id: user_id)
+    end
+  end
+end
+
+Item.first.orders.for_user(current_user)
+
+proxy_association.owner returns the object that the association is a part of. proxy_association.reflection returns the reflection object that describes the association. proxy_association.target returns the associated object for belongs_to or has_one, or the collection of associated objects for has_many or has_and_belongs_to_many.
+
+From: http://guides.rubyonrails.org/association_basics.html#association-extensions
+Also included in Rails Antipatterns - Best Practice Ruby on Rails Refactoring, Chad Pytel & Tammer Saleh
+
+## Adjusting datetime
+ adjusted_datetime = (datetime_from_form.to_time - n.hours).to_datetime
+
+## 11.1 Optimistic Locking
+
+Optimistic locking allows multiple users to access the same record for edits, and assumes a minimum of conflicts with the data. It does this by checking whether another process has made changes to a record since it was opened. An ActiveRecord::StaleObjectError exception is thrown if that has occurred and the update is ignored.
+from: http://guides.rubyonrails.org/active_record_querying.html
+http://railscasts.com/episodes/109-tracking-attribute-changes
+
+## Bootstrapping data with erb
+window.people = <%= @people.to_json %>;
