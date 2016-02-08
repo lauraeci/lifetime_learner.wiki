@@ -43,25 +43,6 @@ Example:
 
 `import abc`
 
-
-`class DrivingDistanceEstimation:`
-
-    `"""Abstract class for predicting driving distances."""`
-
-    `__metaclass__ = abc.ABCMeta`
-
-    `def __init__(self, betas={}):`
-        `"""Initialize an instance with the given dictionary of beta values."""`
-        `self.betas = betas`
-
-    `def estimated_distance(self, straight_line_distance):`
-        `"""Return the estimated distance given a haversine distance."""`
-        `return self._regression_function(straight_line_distance)`
-
-    `@abc.abstractmethod`
-    `def _regression_function(self, straight_line_distance):`
-        `"""Return a float estimating a distance given a haversine distance."""`
-
 New-style classes inherit their metaclass from their base class (e.g. object), unless `__metaclass__` is provided as a class variable.
 
 https://docs.python.org/2.7/reference/datamodel.html
