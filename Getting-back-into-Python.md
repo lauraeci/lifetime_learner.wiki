@@ -39,9 +39,6 @@ https://www.python.org/dev/peps/pep-3119/
 
 A new module abc which serves as an "ABC support framework". It defines a metaclass for use with ABCs and a decorator that can be used to define abstract methods.
 
-Example:
-
-`import abc`
 
 New-style classes inherit their metaclass from their base class (e.g. object), unless `__metaclass__` is provided as a class variable.
 
