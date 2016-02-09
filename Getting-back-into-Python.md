@@ -1,4 +1,4 @@
-**Python is a little different than Ruby, here's what you forgot about Python:**
+**Python is a little different than Ruby, here's what I forgot about Python:**
 
 **Python string formatting**
 https://docs.python.org/2/library/string.html#format-specification-mini-language
