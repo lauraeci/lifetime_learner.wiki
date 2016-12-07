@@ -70,3 +70,11 @@ Example:
 # good
 [].detect { |item| true }
 [].reverse.detect { |item| true }
+
+
+More on using symbols in ruby array methods
+https://www.sitepoint.com/guide-ruby-collections-part-arrays/
+
+Funkiness with rubocop
+https://github.com/bbatsov/rubocop/issues/376
+https://github.com/bbatsov/rubocop/blob/master/config/default.yml
