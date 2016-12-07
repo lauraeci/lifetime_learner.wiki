@@ -100,3 +100,5 @@ More fun..
 * http://grafana.org
 
 * https://github.com/mariano-fiorentino/amidGUI
+
+* https://console.aws.amazon.com/polly/home?region=us-east-1
