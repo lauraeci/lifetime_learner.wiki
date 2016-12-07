@@ -78,3 +78,6 @@ https://www.sitepoint.com/guide-ruby-collections-part-arrays/
 Funkiness with rubocop
 https://github.com/bbatsov/rubocop/issues/376
 https://github.com/bbatsov/rubocop/blob/master/config/default.yml
+
+Github ruby syntax style guide:
+https://github.com/styleguide/ruby/syntax
