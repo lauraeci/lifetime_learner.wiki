@@ -30,7 +30,7 @@ a.flat_map(&b) works exactly like a.map(&b).flatten!(1)
 
 ## How about association extensions?
 
-```Take advantage of active record associations 
+Take advantage of active record associations 
 class Item < ActiveRecord::Base
 has_many :orders do
   def for_user(user_id)
@@ -38,7 +38,7 @@ has_many :orders do
      end
   end
 end
-```
+
 
 Item.first.orders.for_user(current_user)
 
