@@ -31,13 +31,13 @@ a.flat_map(&b) works exactly like a.map(&b).flatten!(1)
 ## How about association extensions?
 
 Take advantage of active record associations 
-class Item < ActiveRecord::Base
-has_many :orders do
-  def for_user(user_id)
-        where(user_id: user_id)
-     end
-  end
-end
+`class Item < ActiveRecord::Base`
+`has_many :orders do`
+  `def for_user(user_id)`
+        `where(user_id: user_id)`
+     `end`
+  `end`
+`end`
 
 
 Item.first.orders.for_user(current_user)
