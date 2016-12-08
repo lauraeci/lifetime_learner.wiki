@@ -24,18 +24,21 @@ http://apidock.com/ruby/Enumerable/flat_map
 returns an array
 a.flat_map(&b) works exactly like a.map(&b).flatten!(1)
 
-http://apidock.com/ruby/Enumerable/inject
+* http://apidock.com/ruby/Enumerable/inject
+
+* https://robots.thoughtbot.com/derive-inject-for-a-better-understanding
 
 ## How about association extensions?
 
-```Take advantage of active record associations ```
-```class Item < ActiveRecord::Base```
-```   has_many :orders do```
-```      def for_user(user_id)```
-```         where(user_id: user_id)```
-```      end```
-```   end```
-```end```
+```Take advantage of active record associations 
+class Item < ActiveRecord::Base
+has_many :orders do
+  def for_user(user_id)
+        where(user_id: user_id)
+     end
+  end
+end
+```
 
 Item.first.orders.for_user(current_user)
 
