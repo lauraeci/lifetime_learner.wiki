@@ -24,6 +24,8 @@ http://apidock.com/ruby/Enumerable/flat_map
 returns an array
 a.flat_map(&b) works exactly like a.map(&b).flatten!(1)
 
+http://apidock.com/ruby/Enumerable/inject
+
 ## How about association extensions?
 
 ```Take advantage of active record associations ```
