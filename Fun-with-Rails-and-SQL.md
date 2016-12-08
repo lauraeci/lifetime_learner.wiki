@@ -86,3 +86,20 @@ https://github.com/bbatsov/rubocop/blob/master/config/default.yml
 
 Github ruby syntax style guide:
 https://github.com/styleguide/ruby/syntax
+
+
+[11] pry(main)> d.route.tasks.group(:status).count
+  Route Load (0.3ms)  SELECT `routes`.* FROM `routes` WHERE `routes`.`type` IN ('Route') AND `routes`.`id` = 138782 LIMIT 1
+  ConveyanceType Load (0.2ms)  SELECT `conveyance_types`.* FROM `conveyance_types` WHERE `conveyance_types`.`id` = 1 LIMIT 1
+  BaseTransport Load (0.4ms)  SELECT `deliveries`.* FROM `deliveries` WHERE `deliveries`.`route_id` = 138782
+   (0.5ms)  SELECT COUNT(*) AS count_all, status AS status FROM `tasks` WHERE `tasks`.`taskable_id` IN (501913, 501914) AND `tasks`.`taskable_type` = 'BaseTransport' GROUP BY status
+=> {"assigned"=>7, "canceled"=>1}
+
+
+[10] pry(main)> d.tasks.group(:status).count
+   (0.6ms)  SELECT COUNT(*) AS count_all, status AS status FROM `tasks` WHERE `tasks`.`taskable_id` = 501914 AND `tasks`.`taskable_type` = 'BaseTransport' GROUP BY status
+=> {"assigned"=>3, "canceled"=>1}
+
+d.route.tasks.includes(:conveyance_types).group(:status).count
+
+reduces the query by grabbing conveyance type up front.
