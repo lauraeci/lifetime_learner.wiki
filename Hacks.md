@@ -1,10 +1,13 @@
 a random theme each time that oh-my-zsh is loaded.
 # See https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
 
+
+```
 ctrl-e skip to end of line
 ctrl-a skip to the start of the line
 ctrl-w delete the previous word
 ctrl-r search for the last command by name, ctrl-r to continue searching again.
+```
 
 
 Look at my Pull requests:
