@@ -113,6 +113,15 @@ OK I see from that bug (http://bugs.mysql.com/bug.php?id=25544) that because in 
 But is this in SQL standard or is there any other reason why null isn't null. IN programming languages null == null gives me true. Why is this behavior different in database?
 
 ```
+create table tb (
+  a int,
+  b int,
+  c int,
+  unique index (a,b,c)
+);
+```
+
+```
 insert into tb(a,b,c) values (null,null,null); -- ok
 insert into tb(a,b,c) values (null,null,null); -- still ok
 insert into tb(a,b,c) values (null,null,null); -- still ok
