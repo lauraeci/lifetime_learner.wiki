@@ -3,7 +3,7 @@ a random theme each time that oh-my-zsh is loaded.
 # See https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
 ```
 
-
+Iterm useful shortcuts:
 ```
 ctrl-e skip to end of line
 ctrl-a skip to the start of the line
