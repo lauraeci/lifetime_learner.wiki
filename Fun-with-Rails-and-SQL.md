@@ -103,3 +103,24 @@ https://github.com/styleguide/ruby/syntax
 d.route.tasks.includes(:conveyance_types).group(:status).count
 
 reduces the query by grabbing conveyance type up front.
+
+Fun with MYSQL interpretation of nils in uniqueness:
+
+https://bugs.mysql.com/bug.php?id=17825
+
+OK I see from that bug (http://bugs.mysql.com/bug.php?id=25544) that because in MySQL NULL != NULL (SELECT NULL = NULL   return NULL)
+
+But is this in SQL standard or is there any other reason why null isn't null. IN programming languages null == null gives me true. Why is this behavior different in database?
+
+insert into tb(a,b,c) values (null,null,null); -- ok
+insert into tb(a,b,c) values (null,null,null); -- still ok
+insert into tb(a,b,c) values (null,null,null); -- still ok
+insert into tb(a,b,c) values (1,null,null); -- ok
+insert into tb(a,b,c) values (1,2,null); -- ok
+insert into tb(a,b,c) values (1,2,3); -- ok
+insert into tb(a,b,c) values (1,null,null); -- SHOULD FAIL, BUT DOESN'T
+insert into tb(a,b,c) values (1,2,null); -- SHOULD FAIL, BUT DOESN'T
+insert into tb(a,b,c) values (1,null,1); -- ok
+insert into tb(a,b,c) values (1,null,1); -- SHOULD FAIL, BUT DOESN'T
+insert into tb(a,b,c) values (1,2,3); -- fails correctly
+
