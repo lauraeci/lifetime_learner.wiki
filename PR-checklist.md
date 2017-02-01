@@ -16,6 +16,21 @@ Before submitting a PR make sure you've checked the following:
 
 ### Did you leave any extra code?
 
+### Expected Behavior
+### Actual Behavior
+### Steps to reproduce the behavior
+
+Fixes #
+
+Changes proposed in this Pull Request
+
+Ensure the PR description clearly describes the problem and solution. Include the relevant issue number if applicable.
+
+Before submitting, please read the Contributing to Ruby on Rails guide to know more about coding conventions and benchmarks.
+
+
+
+
 ### Did you forget to commit any code?
 
 ### Did you accidently commit space changes?
