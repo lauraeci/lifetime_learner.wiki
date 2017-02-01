@@ -1,6 +1,8 @@
 Before submitting a PR make sure you've checked the following:
 
 ### Did you squash for too many commits?
+Squashing with SourceTree
+https://www.youtube.com/watch?v=mBCJCuU3p7I
 
 ### Did you double check your Validations?
 * Do they happen in the correct state?
