@@ -53,4 +53,8 @@ https://quickleft.com/blog/pull-request-templates-make-code-review-easier/
 
 ### Is there any environment specific code that needs to be tested?  Settings in prod for example?
 
+Other considerations:
+Does the api response need to be translated?
+Does the api response potentially give attackers information they shouldn't get, example: tells them when a user email exists.
+
 
