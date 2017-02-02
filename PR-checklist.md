@@ -57,4 +57,8 @@ Other considerations:
 Does the api response need to be translated?
 Does the api response potentially give attackers information they shouldn't get, example: tells them when a user email exists.
 
+Check schema migrations syntax:
+
+if index_exists? :<table_name>, [:<column_1>, :<column_2>], name: '<name>'
+
 
