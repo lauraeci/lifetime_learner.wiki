@@ -61,4 +61,6 @@ Check schema migrations syntax:
 
 if index_exists? :<table_name>, [:<column_1>, :<column_2>], name: '<name>'
 
+Make sure indexes are removed or created properly after migration.
+
 
