@@ -8,6 +8,10 @@ https://www.youtube.com/watch?v=mBCJCuU3p7I
 * git rebase -i HEAD~6
 * git push --force
 
+Mark 'reword' on the first one and squash on all the others.
+
+Don't pull from dev until the end (otherwise, rebase/squashing is a pain)
+
 ### Did you double check your Validations?
 * Do they happen in the correct state?
 1. specific: `if: :active?`
