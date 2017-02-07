@@ -13,6 +13,9 @@ Mark 'reword' on the first one and squash on all the others.
 Don't pull from dev until the end (otherwise, rebase/squashing is a pain)
 
 ### Did you double check your Validations?
+
+http://apidock.com/rails/ActiveModel/Validations/ClassMethods/validates
+
 * Do they happen in the correct state?
 1. specific: `if: :active?`
 2. `uniqueness: true`
@@ -23,6 +26,9 @@ Don't pull from dev until the end (otherwise, rebase/squashing is a pain)
 7. validates_with
 8. allow_blank: true
 9. allow_nil: true
+10: {} scope validations using options within the {}.  
+Example: validates :email, format: { with: /\A([^@\s]+)@((?:[-a-z0-9]+\.)+[a-z]{2,})\z/i, on: :create }
+runs format only on create.
 
 ### Did you leave any extra code?
 
