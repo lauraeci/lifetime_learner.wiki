@@ -27,7 +27,7 @@ http://apidock.com/rails/ActiveModel/Validations/ClassMethods/validates
 8. allow_blank: true
 9. allow_nil: true
 10: {} scope validations using options within the {}.  
-Example: validates :email, format: { with: /\A([^@\s]+)@((?:[-a-z0-9]+\.)+[a-z]{2,})\z/i, on: :create }
+Example: `validates :email, format: { with: /\A([^@\s]+)@((?:[-a-z0-9]+\.)+[a-z]{2,})\z/i, on: :create }`
 runs format only on create.
 
 ### Did you leave any extra code?
