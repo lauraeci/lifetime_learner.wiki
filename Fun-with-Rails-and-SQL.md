@@ -135,3 +135,12 @@ insert into tb(a,b,c) values (1,null,1); -- SHOULD FAIL, BUT DOESN'T
 insert into tb(a,b,c) values (1,2,3); -- fails correctly
 
 ```
+
+Recommended Ruby function definition:
+
+`def method_operates_on_subject(subject:, kw_args:)`
+
+First, specify the subject the function is operating on, followed by keyword args.
+
+Keyword args are fancy, if you specify a first argument, this one is stripped out of the rest of the kw_args specified in the second argument with **kw_args.
+
