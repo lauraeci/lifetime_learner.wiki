@@ -144,3 +144,7 @@ First, specify the subject the function is operating on, followed by keyword arg
 
 Keyword args are fancy, if you specify a first argument, this one is stripped out of the rest of the kw_args specified in the second argument with **kw_args.
 
+https://www.codeproject.com/Articles/33052/Visual-Representation-of-SQL-Joins
+
+
+
