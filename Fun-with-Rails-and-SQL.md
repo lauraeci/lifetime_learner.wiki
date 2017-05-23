@@ -146,10 +146,12 @@ Keyword args are fancy, if you specify a first argument, this one is stripped ou
 
 https://www.codeproject.com/Articles/33052/Visual-Representation-of-SQL-Joins
 
-Developing a deeper understanding of Rail's:
+Developing a deeper understanding of Rails:
 What is the difference between rails console and bundle console:
 https://stackoverflow.com/questions/26999901/what-is-the-difference-between-rails-console-and-bundle-console/26999993#26999993
 
 When to load, autoload, require:
 https://stackoverflow.com/questions/804297/when-to-use-require-load-or-autoload-in-ruby#804698
 
+Autoload is alive in Rails 5:
+http://api.rubyonrails.org/classes/ActiveSupport/Autoload.html
