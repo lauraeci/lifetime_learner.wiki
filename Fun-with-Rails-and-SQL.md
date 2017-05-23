@@ -155,3 +155,5 @@ https://stackoverflow.com/questions/804297/when-to-use-require-load-or-autoload-
 
 Autoload is alive in Rails 5:
 http://api.rubyonrails.org/classes/ActiveSupport/Autoload.html
+
+http://urbanautomaton.com/blog/2013/08/27/rails-autoloading-hell/
