@@ -14,4 +14,7 @@ echo export "JAVA_HOME=\$(/usr/libexec/java_home)" >> ~/.bash_profile
 * /Library/PreferencePanes/JavaControlPanel.prefPane
 * /Library/Java/Home
 
+☺  echo $(/usr/libexec/java_home)                                                                     
 /Library/Java/JavaVirtualMachines/jdk1.8.0_131.jdk/Contents/Home
+
+In Intellij configure the JDK to the location above
