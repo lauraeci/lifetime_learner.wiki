@@ -157,3 +157,49 @@ Autoload is alive in Rails 5:
 http://api.rubyonrails.org/classes/ActiveSupport/Autoload.html
 
 http://urbanautomaton.com/blog/2013/08/27/rails-autoloading-hell/
+
+More blogs on Rails:
+* Hey look now upgrading Rails versions is a service you can pay for:
+https://www.upgraderails.com/ 
+(upgrade Rails while you sleep)
+https://hint.io/blog/freebies/RailsUpgradesForFounders.pdf?__s=wbpzo1skvemfpqpn5rhx
+
+* http://ryanbigg.com/2017/06/current-considered-harmful
+https://softwareengineering.stackexchange.com/questions/148108/why-is-global-state-so-evil
+
+* https://stackoverflow.com/questions/7896298/safety-of-thread-current-usage-in-rails/8291218#8291218
+
+* https://labs.contactually.com/adding-read-replicas-in-a-production-ruby-on-rails-system-with-zero-downtime-using-makara-be1d004654b0
+
+* https://appfolio-engineering.squarespace.com/appfolio-engineering/2017/6/11/a-story-of-engineering-passion-and-ruby-hash-tables
+
+* https://engineering.musefind.com/build-your-first-server-side-rendered-react-app-with-rails-f1b43aa97723
+
+* https://blog.faodailtechnology.com/step-by-step-guide-to-consuming-webhooks-with-rails-application-3952acf15832
+
+* https://www.dependable.io/?utm_content=56100419&utm_medium=social&utm_source=linkedin
+
+* The LinkedIn Rails community is actually alive and well with lots of Good resources:
+https://www.linkedin.com/groups/62218/62218-6281041611380088834
+
+* Studying Rails interview questions is helpful to keep up with the Rails gotchas 
+http://www.vaarthas.com/ruby-on-rail-interview-questions/
+
+* I think Implementing Elastic Search in Rails should be easy, this is something I would like to try
+http://www.agiratech.com/elasticsearch-percolator-query-implementation-in-ruby/
+
+* Fat active record models 
+http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord-models/
+
+* There are different web servers backing Rails 
+http://www.bacancytechnology.com/blog/comparison-of-ruby-web-servers
+
+* Redis
+https://blog.faodailtechnology.com/getting-started-with-redis-i-ed55578f36d1
+
+* Hidden Cost Queries in Rails - this is such a big one
+https://alexcastano.com/the-hidden-cost-of-the-invisible-queries-in-rails/
+
+* The Hydra of N+1 queries
+https://evilmartians.com/chronicles/fighting-the-hydra-of-n-plus-one-queries
+
