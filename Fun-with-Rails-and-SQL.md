@@ -194,6 +194,8 @@ http://blog.codeclimate.com/blog/2012/10/17/7-ways-to-decompose-fat-activerecord
 * There are different web servers backing Rails 
 http://www.bacancytechnology.com/blog/comparison-of-ruby-web-servers
 
+* http://blog.honeybadger.io/common-rails-idioms-that-kill-database-performance/?utm_source=twitter&utm_medium=social&utm_campaign=blogpost
+
 * Redis
 https://blog.faodailtechnology.com/getting-started-with-redis-i-ed55578f36d1
 
