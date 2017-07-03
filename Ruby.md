@@ -189,3 +189,16 @@ wrap = *var
 
 The double **splat operator in Ruby
 Works with hashes but not in the way you might think.
+
+Keyword arguments
+This feature introduced in Ruby 2.0 is related to the double splat operator. You can define a method with keyword arguments, this means the parameters have a name. When you want to call a keyword argument method you have to name each argument:
+
+def keyword_arguments(key_a: :default_a, key_b: :default_b)
+  [key_a, key_b]
+end
+
+keyword_arguments(key_a: :a, key_b: :b)
+=> [:a, :b]
+
+keyword_arguments(key_b: :b, key_a: :a)
+=> [:a, :b]
