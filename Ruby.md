@@ -25,23 +25,24 @@ Found a good blog on Splats from Alex Castano
 
 https://alexcastano.com/everything-about-ruby-splats/
 
-`def class_string(*arr, **hash)`
-  `hash`
-    `.map { |css, bool| css if bool }`
-    `.compact`
-    `.concat(arr)`
-    `.map(&:to_s)`
-    `.join(" ")`
-`end`
+    def class_string(*arr, **hash)    
+          hash    
+        .map { |css, bool| css if bool }    
+        .compact    
+        .concat(arr)    
+        .map(&:to_s)    
+        .join(" ")    
+    end    
 
 Alex found a bug in this method
 
-`def splat_test(*array, **hash)`
-  `puts "array: #{array} ; hash: #{hash}"`
-`end`
+    def splat_test(*array, **hash)    
+      puts "array: #{array} ; hash: #{hash}"    
+    end    
 
-splat_test(42, 'foo' => 'foo', baz: :baz, String => String, bar: :bar)
-# array: [42, {"foo"=>"foo", String=>String}] ; hash: {:baz=>:baz, :bar=>:bar}
+    splat_test(42, 'foo' => 'foo', baz: :baz, String => String, bar: :bar)
+    # array: [42, {"foo"=>"foo", String=>String}] ; hash: {:baz=>:baz, :bar=>:bar}
+    
 Bazinga splat!
 Bazinga splat!
 And this is the reason why Alex wrote this post because the unexpected handling of hash and array grouped the arguments.
@@ -52,22 +53,22 @@ The simple splat works with arrays.
 Ruby splat with methods
 One of the main uses of the splats is to receive an undefined number of arguments:
 
-    `def splat_arguments(*args)`
-       `args`
-     `end`
+        def splat_arguments(*args)    
+           args    
+         end    
 
-    `splat_arguments(:linux, "ms", String)`
-    `=> [:linux, "ms", String]`
+        splat_arguments(:linux, "ms", String)    
+        => [:linux, "ms", String]    
 
-    `splat_arguments(linux: :cool, arch: :very_cool)`
-    `=> [{:linux=>:cool, :arch=>:very_cool}]`
+        splat_arguments(linux: :cool, arch: :very_cool)    
+        => [{:linux=>:cool, :arch=>:very_cool}]    
 
 More complex examples:
 It works with more arguments as well:
 
-   `def splat_more_arguments(a, *args, c)`
-      `puts "a #{a} ; args #{args} ; c #{c}"`
-   `end`
+    def splat_more_arguments(a, *args, c)    
+      puts "a #{a} ; args #{args} ; c #{c}"    
+    end    
 
     splat_more_arguments(:archlinux, :elementaryos, :gentoo, :ubuntu, :centos)
     # a: archlinux ; args: [:elementaryos, :gentoo, :ubuntu] ; c: centos
@@ -83,108 +84,108 @@ It works with more arguments as well:
 
 You can avoid giving a name to the splat variable. This way you show your intention of not using those variables and it won’t be confused with a possible bug in the future:
 
-`def anonymous_splat_arguments(first, *, last)`
-  `[first, last]`
-`end`
+    def anonymous_splat_arguments(first, *, last)    
+      [first, last]    
+    end    
 
-`anonymous_splat_arguments(:archlinux, :elementaryos, :gentoo, :ubuntu, :centos)`
-`=> [:archlinux, :centos]`
+    anonymous_splat_arguments(:archlinux, :elementaryos, :gentoo, :ubuntu, :centos)    
+    => [:archlinux, :centos]    
 
-`# Other interesting use`
-`def inspected_method(*)`
-  `puts "before calling inspected_method"`
-  `super`
-  `puts "after calling inspected_method"`
-`end`
+    # Other interesting use    
+    def inspected_method(*)    
+      puts "before calling inspected_method"    
+      super    
+      puts "after calling inspected_method"    
+    end    
 
 Using splats with blocks
 The previous points are also true for blocks:
 
-`def block_splat`
-  `yield(:linux, "ms", String)`
-`end`
+    def block_splat    
+      yield(:linux, "ms", String)    
+    end    
 
-`block_splat do |*args|`
-  `p args`
-`end`
-`# [:linux, "ms", String]`
+    block_splat do |*args|    
+      p args    
+    end    
+    # [:linux, "ms", String]    
 
-`def splatted_block`
-  `distros = [:archlinux, :elementaryos, :gentoo, :ubuntu, :centos]`
-  `yield *distros`
-`end`
+    def splatted_block    
+      distros = [:archlinux, :elementaryos, :gentoo, :ubuntu, :centos]    
+      yield *distros    
+    end    
 
-`splatted_block do |best, better, good, common, secure|`
-  `puts "#{best}, #{better}, #{good}, #{common}, #{secure}"`
-`end`
-`# archlinux, elementaryos, gentoo, ubuntu, centos`
+    splatted_block do |best, better, good, common, secure|    
+      puts "#{best}, #{better}, #{good}, #{common}, #{secure}"    
+    end    
+    # archlinux, elementaryos, gentoo, ubuntu, centos    
 
 Array destructuring with splats
 The simple splat can be used outside the method definitions and calls. It can be used in assignments in a very analogous way:
 
-`distros = [:archlinux, :elementaryos, :gentoo, :centos, :ubuntu]`
-`best, *rest, last = distros`
-`puts "best: #{best} ; rest: #{rest} ; last: #{last}"`
-`# first: archlinux ; rest: [:elementaryos, :gentoo, :centos] ; last: ubuntu`
+    distros = [:archlinux, :elementaryos, :gentoo, :centos, :ubuntu]    
+    best, *rest, last = distros    
+    puts "best: #{best} ; rest: #{rest} ; last: #{last}"    
+    # first: archlinux ; rest: [:elementaryos, :gentoo, :centos] ; last: ubuntu    
 
 Alex discovered Splat is not very performant technique. 
 
 An astute reader may have realized that it is not exactly the same as using first and last methods, or [1], [2], [-1], [-2], etc. For example:
 
-`first, *, last = [:a]`
-`first`
-`=> :a`
-`last`
-`=> nil`
+    first, *, last = [:a]    
+    first    
+    => :a    
+    last    
+    => nil    
 
-`first = [:a].first`
-`first`
-`=> :a`
-`last = [:a].last`
-`last`
-`=> :a`
+    first = [:a].first    
+    first    
+    => :a    
+    last = [:a].last    
+    last    
+    => :a    
 
 Fact: first and last are not always the same that using splats!
 
 Flatten arrays with splats
 
-`distros = [:archlinux, :elementaryos, :gentoo, :centos, :ubuntu]`
-`more_distros = [:debian, *distros, :fedora]`
-`=> [:debian, :archlinux, :elementaryos, :gentoo, :centos, :ubuntu, :fedora]`
+    distros = [:archlinux, :elementaryos, :gentoo, :centos, :ubuntu]    
+    more_distros = [:debian, *distros, :fedora]    
+    => [:debian, :archlinux, :elementaryos, :gentoo, :centos, :ubuntu, :fedora]    
 
 Wrap in an array with splats
 Last but not least, did you know splats can also replace the Array() method?
 
-Array("string")
-=> ["string"]
+    Array("string")
+    => ["string"]
 
-wrap = *"string"
-=> ["string"]
+    wrap = *"string"
+    => ["string"]
 
-wrap = *1
-=> [1]
+    wrap = *1
+    => [1]
 
-Array(nil)
-=> []
+    Array(nil)
+    => []
 
-wrap = *nil
-=> []
+    wrap = *nil
+    => []
 
-var = "string"
-wrap = *var
-=> ["string"]
+    var = "string"
+    wrap = *var
+    => ["string"]
 
-var = 1
-wrap = *var
-=> [1]
+    var = 1
+    wrap = *var
+    => [1]
 
-var = [1]
-wrap = *var
-=> [1]
+    var = [1]
+    wrap = *var
+    => [1]
 
-var = nil
-wrap = *var
-=> []
+    var = nil
+    wrap = *var
+    => []
 
 
 The double **splat operator in Ruby
@@ -193,12 +194,12 @@ Works with hashes but not in the way you might think.
 Keyword arguments
 This feature introduced in Ruby 2.0 is related to the double splat operator. You can define a method with keyword arguments, this means the parameters have a name. When you want to call a keyword argument method you have to name each argument:
 
-def keyword_arguments(key_a: :default_a, key_b: :default_b)
-  [key_a, key_b]
-end
+    def keyword_arguments(key_a: :default_a, key_b: :default_b)
+      [key_a, key_b]
+    end
 
-keyword_arguments(key_a: :a, key_b: :b)
-=> [:a, :b]
+    keyword_arguments(key_a: :a, key_b: :b)
+    => [:a, :b]
 
-keyword_arguments(key_b: :b, key_a: :a)
-=> [:a, :b]
+    keyword_arguments(key_b: :b, key_a: :a)
+    => [:a, :b]
