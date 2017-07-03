@@ -185,3 +185,7 @@ wrap = *var
 var = nil
 wrap = *var
 => []
+
+
+The double **splat operator in Ruby
+Works with hashes but not in the way you might think.
