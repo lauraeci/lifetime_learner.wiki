@@ -1,6 +1,6 @@
 Table of Contents:
-* * * * *   Splats
-* * * * *   Array formatting %w 
+* Splats
+* Array formatting %w 
 
 
 
