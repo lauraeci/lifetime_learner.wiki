@@ -12,7 +12,16 @@ Both are exactly the same thing. If there even was any performance difference, i
 
 The above conversation is an example of a big problem in Ruby, so many theoretical conversations like this where people make attempts to argue something without proving their case or use benchmarks that don't fully capture the problem.  Does the performance and behavior of difference semantic statements get altered when one attempts to study them?
 
-Splats from 
+
+--------------------------------------------------------------------------
+
+When I first saw splats in Ruby code, I said to myself "NOOOOOOOOO, WHY??"
+
+Did they not learn lessons from C++ on the problems of using symbols to generate functionality, especially the massive confusion that is created by the overloading of the '*' operator!  No, why?  
+
+I have since come to accept and embrace the splat operator in Ruby.  Along with Keyword args as a way to make simpler interfaces after years of passing around function calls with long argument lists or ugly and confusing option hashes.
+
+Found a good blog on Splats from Alex Castano
 
 https://alexcastano.com/everything-about-ruby-splats/
 
@@ -142,3 +151,37 @@ Flatten arrays with splats
 `distros = [:archlinux, :elementaryos, :gentoo, :centos, :ubuntu]`
 `more_distros = [:debian, *distros, :fedora]`
 `=> [:debian, :archlinux, :elementaryos, :gentoo, :centos, :ubuntu, :fedora]`
+
+Wrap in an array with splats
+Last but not least, did you know splats can also replace the Array() method?
+
+Array("string")
+=> ["string"]
+
+wrap = *"string"
+=> ["string"]
+
+wrap = *1
+=> [1]
+
+Array(nil)
+=> []
+
+wrap = *nil
+=> []
+
+var = "string"
+wrap = *var
+=> ["string"]
+
+var = 1
+wrap = *var
+=> [1]
+
+var = [1]
+wrap = *var
+=> [1]
+
+var = nil
+wrap = *var
+=> []
