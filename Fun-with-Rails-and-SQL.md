@@ -4,7 +4,7 @@ I started writing ruby code that looks like a mix of all the languages I know, J
 
 And end up doing stuff like this...
 
-@account.comments.length 
+    @account.comments.length 
 
 Hey cool... comment is an object, I can ask it its length, but no...
 
@@ -22,7 +22,7 @@ An object is blank if it's false, empty, or a whitespace string. For example, fa
 ## Flat map
 http://apidock.com/ruby/Enumerable/flat_map
 returns an array
-a.flat_map(&b) works exactly like a.map(&b).flatten!(1)
+    a.flat_map(&b) works exactly like a.map(&b).flatten!(1)
 
 * http://apidock.com/ruby/Enumerable/inject
 
@@ -31,13 +31,13 @@ a.flat_map(&b) works exactly like a.map(&b).flatten!(1)
 ## How about association extensions?
 
 Take advantage of active record associations 
-`class Item < ActiveRecord::Base`
-`has_many :orders do`
-  `def for_user(user_id)`
-        `where(user_id: user_id)`
-     `end`
-  `end`
-`end`
+    `class Item < ActiveRecord::Base`
+    `has_many :orders do`
+      `def for_user(user_id)`
+            `where(user_id: user_id)`
+         `end`
+      `end`
+    `end`
 
 
 Item.first.orders.for_user(current_user)
@@ -66,15 +66,15 @@ This cop is used to identify usages of select.first, select.last, find_all.first
 
 Example:
 
-# bad
-[].select { |item| true }.first
-[].select { |item| true }.last
-[].find_all { |item| true }.first
-[].find_all { |item| true }.last
+  # bad
+  [].select { |item| true }.first
+  [].select { |item| true }.last
+  [].find_all { |item| true }.first
+  [].find_all { |item| true }.last
 
-# good
-[].detect { |item| true }
-[].reverse.detect { |item| true }
+  # good
+  [].detect { |item| true }
+  [].reverse.detect { |item| true }
 
 
 More on using symbols in ruby array methods
@@ -88,17 +88,17 @@ Github ruby syntax style guide:
 https://github.com/styleguide/ruby/syntax
 
 
-[11] pry(main)> d.route.tasks.group(:status).count
-  Route Load (0.3ms)  SELECT `routes`.* FROM `routes` WHERE `routes`.`type` IN ('Route') AND `routes`.`id` = 138782 LIMIT 1
-  ConveyanceType Load (0.2ms)  SELECT `conveyance_types`.* FROM `conveyance_types` WHERE `conveyance_types`.`id` = 1 LIMIT 1
-  BaseTransport Load (0.4ms)  SELECT `deliveries`.* FROM `deliveries` WHERE `deliveries`.`route_id` = 138782
-   (0.5ms)  SELECT COUNT(*) AS count_all, status AS status FROM `tasks` WHERE `tasks`.`taskable_id` IN (501913, 501914) AND `tasks`.`taskable_type` = 'BaseTransport' GROUP BY status
-=> {"assigned"=>7, "canceled"=>1}
+  [11] pry(main)> d.route.tasks.group(:status).count
+    Route Load (0.3ms)  SELECT `routes`.* FROM `routes` WHERE `routes`.`type` IN ('Route') AND `routes`.`id` = 138782 LIMIT 1
+    ConveyanceType Load (0.2ms)  SELECT `conveyance_types`.* FROM `conveyance_types` WHERE `conveyance_types`.`id` = 1 LIMIT 1
+    BaseTransport Load (0.4ms)  SELECT `deliveries`.* FROM `deliveries` WHERE `deliveries`.`route_id` = 138782
+     (0.5ms)  SELECT COUNT(*) AS count_all, status AS status FROM `tasks` WHERE `tasks`.`taskable_id` IN (501913, 501914) AND `tasks`.`taskable_type` = 'BaseTransport' GROUP BY status
+  => {"assigned"=>7, "canceled"=>1}
 
 
-[10] pry(main)> d.tasks.group(:status).count
-   (0.6ms)  SELECT COUNT(*) AS count_all, status AS status FROM `tasks` WHERE `tasks`.`taskable_id` = 501914 AND `tasks`.`taskable_type` = 'BaseTransport' GROUP BY status
-=> {"assigned"=>3, "canceled"=>1}
+  [10] pry(main)> d.tasks.group(:status).count
+     (0.6ms)  SELECT COUNT(*) AS count_all, status AS status FROM `tasks` WHERE `tasks`.`taskable_id` = 501914 AND `tasks`.`taskable_type` = 'BaseTransport' GROUP BY status
+  => {"assigned"=>3, "canceled"=>1}
 
 d.route.tasks.includes(:conveyance_types).group(:status).count
 
@@ -113,12 +113,12 @@ OK I see from that bug (http://bugs.mysql.com/bug.php?id=25544) that because in 
 But is this in SQL standard or is there any other reason why null isn't null. IN programming languages null == null gives me true. Why is this behavior different in database?
 
 ```
-create table tb (
-  a int,
-  b int,
-  c int,
-  unique index (a,b,c)
-);
+    create table tb (
+      a int,
+      b int,
+      c int,
+      unique index (a,b,c)
+    );
 ```
 
 ```
