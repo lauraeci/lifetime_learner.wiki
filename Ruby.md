@@ -25,20 +25,20 @@ Found a good blog on Splats from Alex Castano
 
 https://alexcastano.com/everything-about-ruby-splats/
 
-def class_string(*arr, **hash)
-  hash
-    .map { |css, bool| css if bool }
-    .compact
-    .concat(arr)
-    .map(&:to_s)
-    .join(" ")
-end
+`def class_string(*arr, **hash)`
+  `hash`
+    `.map { |css, bool| css if bool }`
+    `.compact`
+    `.concat(arr)`
+    `.map(&:to_s)`
+    `.join(" ")`
+`end`
 
 Alex found a bug in this method
 
-def splat_test(*array, **hash)
-  puts "array: #{array} ; hash: #{hash}"
-end
+`def splat_test(*array, **hash)`
+  `puts "array: #{array} ; hash: #{hash}"`
+`end`
 
 splat_test(42, 'foo' => 'foo', baz: :baz, String => String, bar: :bar)
 # array: [42, {"foo"=>"foo", String=>String}] ; hash: {:baz=>:baz, :bar=>:bar}
@@ -52,34 +52,34 @@ The simple splat works with arrays.
 Ruby splat with methods
 One of the main uses of the splats is to receive an undefined number of arguments:
 
-def splat_arguments(*args)
-  args
-end
+    `def splat_arguments(*args)`
+       `args`
+     `end`
 
-splat_arguments(:linux, "ms", String)
-=> [:linux, "ms", String]
+    `splat_arguments(:linux, "ms", String)`
+    `=> [:linux, "ms", String]`
 
-splat_arguments(linux: :cool, arch: :very_cool)
-=> [{:linux=>:cool, :arch=>:very_cool}]
+    `splat_arguments(linux: :cool, arch: :very_cool)`
+    `=> [{:linux=>:cool, :arch=>:very_cool}]`
 
 More complex examples:
 It works with more arguments as well:
 
-def splat_more_arguments(a, *args, c)
-  puts "a #{a} ; args #{args} ; c #{c}"
-end
+   `def splat_more_arguments(a, *args, c)`
+      `puts "a #{a} ; args #{args} ; c #{c}"`
+   `end`
 
-splat_more_arguments(:archlinux, :elementaryos, :gentoo, :ubuntu, :centos)
-# a: archlinux ; args: [:elementaryos, :gentoo, :ubuntu] ; c: centos
+    splat_more_arguments(:archlinux, :elementaryos, :gentoo, :ubuntu, :centos)
+    # a: archlinux ; args: [:elementaryos, :gentoo, :ubuntu] ; c: centos
 
-splat_more_arguments(:archlinux, :centos)
-# a: archlinux ; args: [] ; c centos
+    splat_more_arguments(:archlinux, :centos)
+    # a: archlinux ; args: [] ; c centos
 
-splat_more_arguments(:archlinux, [:elementaryos, :gentoo], :ubuntu, :centos)
-# a: archlinux ; args: [[:elementaryos, :gentoo], :ubuntu] ; c: centos
+    splat_more_arguments(:archlinux, [:elementaryos, :gentoo], :ubuntu, :centos)
+    # a: archlinux ; args: [[:elementaryos, :gentoo], :ubuntu] ; c: centos
 
-splat_more_arguments(:archlinux)
-# ArgumentError: wrong number of arguments (given 1, expected 2+)
+    splat_more_arguments(:archlinux)
+    # ArgumentError: wrong number of arguments (given 1, expected 2+)
 
 You can avoid giving a name to the splat variable. This way you show your intention of not using those variables and it won’t be confused with a possible bug in the future:
 
