@@ -1,5 +1,21 @@
 # Coming from a traditional development background into Ruby on Rails...
 
+Difference between 
+
+https://apidock.com/rails/Object/try
+
+
+[3:27] 
+https://stackoverflow.com/questions/26655032/try-vs-performance#26659608
+
+stackoverflow.com
+.Try vs && performance
+Suppose I have an incoming value from a SQL query, like so: grok = Foo.select(:foo_attr1, :foo_attr2).first foo_attr2 is a nullable field. 
+
+
+Now suppose I need to do stuff to the output if it exist...
+
+
 I started writing ruby code that looks like a mix of all the languages I know, Java, C, C++...
 
 And end up doing stuff like this...
