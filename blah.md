@@ -1,10 +1,7 @@
 ```
 {
-   ".properties.org": {
-      "value": "all-green-org"
-   },
-   ".properties.space": {
-      "value": "all-green-space"
+   ".properties.allow_paid_service_plans": {
+      "value": "false"
    }
 }
 ```
