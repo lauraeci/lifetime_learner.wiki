@@ -59,6 +59,9 @@ https://stackoverflow.com/questions/35307595/create-docker-image-from-existing-v
 
 https://docs.microsoft.com/en-us/virtualization/hyper-v-on-windows/quick-start/quick-create-virtual-machine
 
+Pluralsight:
+https://app.pluralsight.com/library/courses/managing-azure-iaas-with-powershell/table-of-contents?aid=7010a000001xAKZAA2
+
 
 
 
