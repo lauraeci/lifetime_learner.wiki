@@ -1,6 +1,5 @@
-https://portal.azure.com/#@lauraunterguggenbergeroutlo.onmicrosoft.com/resource/subscriptions/05443f89-f13b-4948-8c67-bc330e779927/resourcegroups/eco_group/providers/Microsoft.ContainerService/managedClusters/gameserver/overview
+https://portal.azure.com/
 
-https://portal.azure.com/#@lauraunterguggenbergeroutlo.onmicrosoft.com/resource/subscriptions/05443f89-f13b-4948-8c67-bc330e779927/overview
 
 Install the Azure CLI 2.0
 https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest
