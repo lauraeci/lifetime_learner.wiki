@@ -33,10 +33,15 @@ In an Admin Power Shell
 
 
 Open Azure CLI version 2.0.27 or later. This will not work in cloud shell and must be running on your local machine. How to install the Azure CLI
+
 `az login --use-device-code`
+
 `az aks install-cli`
+
 `az aks get-credentials --resource-group eco_group --name gameserver`
+
 `az aks browse --resource-group eco_group --name gameserver`
+
 
 
 User Hyper V not virtual box
